@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFACD;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    overflow: hidden;
+    height: 100%;
+}
+
+#quoteTitle{
+    font-size:2rem;
+    padding-bottom: 0;
+}
+h1{
+    font-weight: 500;
+    padding-top: 0;
+    margin: 0.5rem;
+    font-size: 0.8rem;
+}
+header span{
+    color:#B22222;
+    text-shadow: 2px 2px 1.5px black;
+}
+header{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 0.2rem;
+    padding-bottom: 0;
+    background-color: #FFD700;
+    font-weight: 600;
+}
+.biography{
+    border-radius: 5px;
+    margin: 0.5rem auto;
+    max-width: 900px;
+    padding: 10px 10px;
+    border: 1px solid rgba(0, 0, 0, 0.253);
+    display: block;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: -2px 2px 3px #3333333b;
+    background-color:#f3e99338;
+}
+
+.biography img{
+    margin-bottom: 0.5px;
+}
+/* .biography h2{
+    font-weight: 800;
+} */
+
+.whoSaid{
+    font-weight: 600;
+}
+
+.achievements{
+    border-radius: 5px;
+    margin: 0.5rem auto;
+    max-width: 900px;
+    padding: 10px 10px;
+    border: 1px solid rgba(0, 0, 0, 0.253);
+    display: block;
+    justify-content: space-between;
+    align-items: flex-start;
+    box-shadow: -2px 2px 3px #3333333b;
+    background-color:#f3e99338;
+}
+
+.achivTitle{
+    font-weight: 600;
+}
+
+footer{
+    background-color: #FFD700;
+    height: 100%;
+    font-weight: 600;
+    font-size: 0.8em;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2{
+    margin: 15px;
+}
